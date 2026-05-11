@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+* {
+  scrollbar-width: none;        /* Firefox */
+  -ms-overflow-style: none;     /* IE / Edge */
+}
+
+*::-webkit-scrollbar {
+  display: none;                /* Chrome / Safari */
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 20% -10%, rgba(99, 102, 241, 0.25), transparent 35%),
+    radial-gradient(circle at 80% -20%, rgba(168, 85, 247, 0.2), transparent 35%),
+    #05070f;
+  color: #f3f4f6;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(135deg, rgba(16, 20, 39, 0.92), rgba(20, 27, 54, 0.85));
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+  border-radius: 18px;
+}
